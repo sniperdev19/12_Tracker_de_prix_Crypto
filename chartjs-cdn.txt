@@ -1,0 +1,3 @@
+// Chart.js CDN pour les graphiques
+// À inclure dans le <head> de index.html
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
